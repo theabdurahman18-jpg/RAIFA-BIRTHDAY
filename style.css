@@ -1,0 +1,231 @@
+body{
+  margin:0;
+  text-align:center;
+  font-family:Arial;
+  color:white;
+
+  /* FULL FAMILY BACKGROUND IMAGE, slightly larger */
+  background-image: url("r1.jpeg");
+  background-size: 35% auto;       /* increase size horizontally */
+  background-repeat: no-repeat;
+  background-position: center top; /* keep faces visible */
+  background-color: black;
+}
+
+#passwordPage{
+
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+
+background:white;
+color:black;
+padding:30px;
+
+border-radius:20px;
+
+}
+
+
+
+#mainSite{
+
+display:none;
+padding:20px;
+
+}
+
+
+
+.title{
+
+font-size:30px;
+background:linear-gradient(90deg,pink,purple,skyblue,yellow);
+-webkit-background-clip:text;
+color:transparent;
+
+animation:rainbow 5s infinite;
+
+}
+
+@keyframes rainbow{
+
+0%{filter:hue-rotate(0)}
+100%{filter:hue-rotate(360deg)}
+
+}
+
+
+
+/* PHOTO */
+
+.photoBox img{
+
+width:200px;
+border-radius:50%;
+border:6px solid white;
+
+}
+
+
+
+/* CAKE */
+
+.cake{
+
+font-size:50px;
+cursor:pointer;
+
+}
+
+
+
+/* GIFT */
+
+.gift{
+
+font-size:70px;
+cursor:pointer;
+margin-top:20px ;
+
+}
+
+
+
+#giftPhoto{
+
+display:none;
+width:200px;
+border-radius:20px;
+margin-top: 70px;
+
+}
+
+
+
+/* GALLERY */
+
+.gallery{
+
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+margin-top:30px ;
+
+}
+
+.gallery img{
+
+width:120px;
+margin:10px;
+border-radius:10px;
+
+}
+
+
+
+/* CELEBRATE BUTTON */
+
+.celebrate{
+
+padding:12px 25px;
+font-size:20px;
+background:pink;
+border:none;
+border-radius:10px;
+cursor:pointer;
+
+}
+
+
+
+/* FIREWORK TEXT */
+
+#fireworks{
+
+display:none;
+font-size:40px;
+margin-top:20px;
+
+}
+
+
+
+/* AGE COUNTER */
+
+#ageCounter{
+
+font-size:30px;
+color:yellow;
+
+}
+
+
+
+/* BALLOONS */
+
+.balloon{
+
+position:fixed;
+bottom:-100px;
+font-size:50px;
+
+animation:float 10s infinite;
+
+}
+
+.b1{left:10%}
+.b2{left:50%}
+.b3{left:80%}
+
+@keyframes float{
+
+0%{bottom:-100px}
+100%{bottom:110%}
+
+}
+
+
+
+/* BUTTERFLIES */
+
+.butterfly{
+
+position:fixed;
+font-size:40px;
+
+animation:fly 8s infinite;
+
+}
+
+.bf1{left:20%;top:60%}
+.bf2{left:70%;top:30%}
+
+@keyframes fly{
+
+0%{transform:translateX(0)}
+50%{transform:translateX(80px)}
+100%{transform:translateX(0)}
+
+}
+
+
+
+/* MAGIC CURSOR */
+
+.sparkle{
+
+position:fixed;
+pointer-events:none;
+font-size:18px;
+animation:spark 1s forwards;
+
+}
+
+@keyframes spark{
+
+0%{opacity:1}
+100%{opacity:0;transform:translateY(-30px)}
+
+}
